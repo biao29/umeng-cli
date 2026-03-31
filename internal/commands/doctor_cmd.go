@@ -5,8 +5,8 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"github.com/aspect-build/umeng-cli/internal/config"
-	"github.com/aspect-build/umeng-cli/internal/harness"
+	"github.com/biao29/umeng-cli/internal/config"
+	"github.com/biao29/umeng-cli/internal/harness"
 )
 
 func newDoctorCmd() *cobra.Command {

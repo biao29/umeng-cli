@@ -6,11 +6,11 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"github.com/aspect-build/umeng-cli/internal/api"
-	"github.com/aspect-build/umeng-cli/internal/auth"
-	clierr "github.com/aspect-build/umeng-cli/internal/errors"
-	"github.com/aspect-build/umeng-cli/internal/output"
-	"github.com/aspect-build/umeng-cli/internal/version"
+	"github.com/biao29/umeng-cli/internal/api"
+	"github.com/biao29/umeng-cli/internal/auth"
+	clierr "github.com/biao29/umeng-cli/internal/errors"
+	"github.com/biao29/umeng-cli/internal/output"
+	"github.com/biao29/umeng-cli/internal/version"
 )
 
 var (

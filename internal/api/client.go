@@ -11,8 +11,8 @@ import (
 	"strings"
 	"time"
 
-	clierr "github.com/aspect-build/umeng-cli/internal/errors"
-	"github.com/aspect-build/umeng-cli/internal/version"
+	clierr "github.com/biao29/umeng-cli/internal/errors"
+	"github.com/biao29/umeng-cli/internal/version"
 )
 
 // Client is the Umeng Open API HTTP client.

@@ -1,4 +1,4 @@
-module github.com/aspect-build/umeng-cli
+module github.com/biao29/umeng-cli
 
 go 1.23.6
 

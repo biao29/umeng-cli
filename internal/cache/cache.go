@@ -7,8 +7,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/aspect-build/umeng-cli/internal/config"
-	"github.com/aspect-build/umeng-cli/internal/models"
+	"github.com/biao29/umeng-cli/internal/config"
+	"github.com/biao29/umeng-cli/internal/models"
 )
 
 const (

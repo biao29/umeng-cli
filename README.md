@@ -4,11 +4,19 @@
 
 ## 安装
 
+一键安装：
+
 ```bash
-go install github.com/aspect-build/umeng-cli/cmd/umeng@latest
+curl -fsSL https://raw.githubusercontent.com/biao29/umeng-cli/main/scripts/install.sh | bash
 ```
 
-或从 [Releases](https://github.com/aspect-build/umeng-cli/releases) 下载预编译二进制。
+或通过 Go：
+
+```bash
+go install github.com/biao29/umeng-cli/cmd/umeng@latest
+```
+
+或从 [Releases](https://github.com/biao29/umeng-cli/releases) 下载预编译二进制。
 
 ## 配置
 

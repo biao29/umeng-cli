@@ -3,7 +3,7 @@ package commands
 import (
 	"testing"
 
-	"github.com/aspect-build/umeng-cli/internal/output"
+	"github.com/biao29/umeng-cli/internal/output"
 )
 
 func TestNormalizeProductName(t *testing.T) {
