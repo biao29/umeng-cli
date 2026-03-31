@@ -1,0 +1,15 @@
+name: '@biao29/umeng'
+version: 0.1.2
+type: cli
+description: umeng stats
+author: biao29
+repository: https://github.com/biao29/umeng-cli
+skill:
+    entry: skills/umeng/SKILL.md
+    origin: native
+cli:
+    binary: umeng
+    verify: 0.1.0
+    auth: umeng version
+install:
+    script: https://raw.githubusercontent.com/biao29/umeng-cli/main/scripts/install.sh
