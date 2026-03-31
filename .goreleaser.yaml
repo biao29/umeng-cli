@@ -1,0 +1,50 @@
+version: 2
+project_name: umeng-cli
+
+before:
+  hooks:
+    - go mod tidy
+    - go vet ./...
+    - go test ./...
+
+builds:
+  - id: umeng
+    main: ./cmd/umeng
+    binary: umeng
+    env:
+      - CGO_ENABLED=0
+    goos:
+      - darwin
+      - linux
+    goarch:
+      - amd64
+      - arm64
+    ldflags:
+      - -s -w
+      - -X github.com/aspect-build/umeng-cli/internal/version.Version={{.Version}}
+      - -X github.com/aspect-build/umeng-cli/internal/version.Commit={{.Commit}}
+      - -X github.com/aspect-build/umeng-cli/internal/version.Date={{.Date}}
+
+archives:
+  - id: default
+    builds:
+      - umeng
+    name_template: "umeng-cli_{{ .Version }}_{{ .Os }}_{{ .Arch }}"
+    format: tar.gz
+    files:
+      - README.md
+      - LICENSE*
+      - skills/umeng/SKILL.md
+
+checksum:
+  name_template: checksums.txt
+  algorithm: sha256
+
+changelog:
+  sort: asc
+  filters:
+    exclude:
+      - "^docs:"
+      - "^test:"
+      - "^ci:"
+      - "^chore:"

@@ -1,0 +1,40 @@
+# Build output
+bin/
+dist/
+
+# Go
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Environment & credentials
+.env
+.env.*
+*.pem
+*.key
+.umeng.yaml
+
+# Coverage
+coverage.out
+coverage.html
+
+# goreleaser
+dist/
+
+# OS
+Thumbs.db
+
+# Claude Code
+CLAUDE.md
