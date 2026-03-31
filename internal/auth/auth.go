@@ -1,8 +1,8 @@
 package auth
 
 import (
-	"github.com/aspect-build/umeng-cli/internal/config"
-	clierr "github.com/aspect-build/umeng-cli/internal/errors"
+	"github.com/biao29/umeng-cli/internal/config"
+	clierr "github.com/biao29/umeng-cli/internal/errors"
 )
 
 // Credentials holds Umeng API authentication.

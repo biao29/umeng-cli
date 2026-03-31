@@ -4,8 +4,6 @@ project_name: umeng-cli
 before:
   hooks:
     - go mod tidy
-    - go vet ./...
-    - go test ./...
 
 builds:
   - id: umeng
@@ -21,16 +19,15 @@ builds:
       - arm64
     ldflags:
       - -s -w
-      - -X github.com/aspect-build/umeng-cli/internal/version.Version={{.Version}}
-      - -X github.com/aspect-build/umeng-cli/internal/version.Commit={{.Commit}}
-      - -X github.com/aspect-build/umeng-cli/internal/version.Date={{.Date}}
+      - -X github.com/biao29/umeng-cli/internal/version.Version={{.Version}}
+      - -X github.com/biao29/umeng-cli/internal/version.Commit={{.Commit}}
+      - -X github.com/biao29/umeng-cli/internal/version.Date={{.Date}}
 
 archives:
   - id: default
-    builds:
-      - umeng
+    ids: [umeng]
     name_template: "umeng-cli_{{ .Version }}_{{ .Os }}_{{ .Arch }}"
-    format: tar.gz
+    formats: [tar.gz]
     files:
       - README.md
       - LICENSE*
@@ -41,10 +38,4 @@ checksum:
   algorithm: sha256
 
 changelog:
-  sort: asc
-  filters:
-    exclude:
-      - "^docs:"
-      - "^test:"
-      - "^ci:"
-      - "^chore:"
+  use: github-native

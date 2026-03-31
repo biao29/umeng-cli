@@ -5,8 +5,8 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"github.com/aspect-build/umeng-cli/internal/api"
-	"github.com/aspect-build/umeng-cli/internal/output"
+	"github.com/biao29/umeng-cli/internal/api"
+	"github.com/biao29/umeng-cli/internal/output"
 )
 
 func newNewUsersCmd() *cobra.Command {

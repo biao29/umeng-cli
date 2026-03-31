@@ -1,4 +1,4 @@
-MODULE   := github.com/aspect-build/umeng-cli
+MODULE   := github.com/biao29/umeng-cli
 VERSION  := $(shell git describe --tags --always 2>/dev/null || echo "dev")
 COMMIT   := $(shell git rev-parse --short HEAD 2>/dev/null || echo "unknown")
 DATE     := $(shell date -u +"%Y-%m-%dT%H:%M:%SZ")

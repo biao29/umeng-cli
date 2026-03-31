@@ -7,7 +7,7 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"github.com/aspect-build/umeng-cli/internal/harness"
+	"github.com/biao29/umeng-cli/internal/harness"
 )
 
 //go:generate ln -sf ../../skills/umeng/SKILL.md ../skills/SKILL.md

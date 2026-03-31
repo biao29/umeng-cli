@@ -5,8 +5,8 @@ import (
 	"os"
 	"strings"
 
-	"github.com/aspect-build/umeng-cli/internal/models"
-	"github.com/aspect-build/umeng-cli/internal/output"
+	"github.com/biao29/umeng-cli/internal/models"
+	"github.com/biao29/umeng-cli/internal/output"
 )
 
 // platformStats holds per-platform data for merge aggregation.

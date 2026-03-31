@@ -5,7 +5,7 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"github.com/aspect-build/umeng-cli/internal/config"
+	"github.com/biao29/umeng-cli/internal/config"
 )
 
 func newConfigCmd() *cobra.Command {

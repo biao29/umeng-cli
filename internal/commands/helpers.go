@@ -3,10 +3,10 @@ package commands
 import (
 	"github.com/spf13/cobra"
 
-	"github.com/aspect-build/umeng-cli/internal/cache"
-	"github.com/aspect-build/umeng-cli/internal/dateutil"
-	clierr "github.com/aspect-build/umeng-cli/internal/errors"
-	"github.com/aspect-build/umeng-cli/internal/output"
+	"github.com/biao29/umeng-cli/internal/cache"
+	"github.com/biao29/umeng-cli/internal/dateutil"
+	clierr "github.com/biao29/umeng-cli/internal/errors"
+	"github.com/biao29/umeng-cli/internal/output"
 )
 
 // resolveAppkey resolves an appkey from args, --app flag, or default_app config.
