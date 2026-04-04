@@ -1,5 +1,5 @@
 name: '@biao29/umeng'
-version: 0.1.0
+version: 0.1.1
 type: cli
 description: umeng stats api
 author: biao29
@@ -10,7 +10,7 @@ skill:
     origin: native
 cli:
     binary: umeng
-    verify: umeng version
+    verify: umeng --version
 install:
     source: github:biao29/umeng-cli
     script: https://raw.githubusercontent.com/biao29/umeng-cli/main/scripts/install.sh
