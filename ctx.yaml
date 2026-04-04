@@ -1,15 +1,16 @@
 name: '@biao29/umeng'
-version: 0.1.2
+version: 0.1.0
 type: cli
-description: umeng stats
+description: umeng stats api
 author: biao29
+license: MIT
 repository: https://github.com/biao29/umeng-cli
 skill:
     entry: skills/umeng/SKILL.md
     origin: native
 cli:
     binary: umeng
-    verify: 0.1.0
-    auth: umeng version
+    verify: umeng version
 install:
+    source: github:biao29/umeng-cli
     script: https://raw.githubusercontent.com/biao29/umeng-cli/main/scripts/install.sh
