@@ -4,6 +4,7 @@ project_name: umeng-cli
 before:
   hooks:
     - go mod tidy
+    - go vet ./...
 
 builds:
   - id: umeng
@@ -17,6 +18,8 @@ builds:
     goarch:
       - amd64
       - arm64
+    flags:
+      - -trimpath
     ldflags:
       - -s -w
       - -X github.com/biao29/umeng-cli/internal/version.Version={{.Version}}
@@ -38,4 +41,26 @@ checksum:
   algorithm: sha256
 
 changelog:
-  use: github-native
+  sort: asc
+  filters:
+    exclude:
+      - "^docs:"
+      - "^test:"
+
+release:
+  draft: false
+  prerelease: auto
+  mode: append
+  name_template: "v{{.Version}}"
+  header: |
+    ## Installation
+
+    **curl (Linux / macOS):**
+    ```bash
+    curl -fsSL https://raw.githubusercontent.com/biao29/umeng-cli/main/scripts/install.sh | bash
+    ```
+
+    **Go:**
+    ```bash
+    go install github.com/biao29/umeng-cli/cmd/umeng@latest
+    ```

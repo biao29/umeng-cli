@@ -2,11 +2,11 @@ package harness
 
 // Agent represents a detected AI agent.
 type Agent struct {
-	Name         string
-	Installed    bool
-	SkillLinked  bool
-	SkillPath    string
-	Description  string
+	Name        string
+	Installed   bool
+	SkillLinked bool
+	SkillPath   string
+	Description string
 }
 
 // DetectAll returns all detected agents.

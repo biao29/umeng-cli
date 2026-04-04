@@ -10,10 +10,10 @@ import (
 // Option is a functional option for API methods.
 type Option func(map[string]string)
 
-func WithPeriodType(p string) Option  { return func(m map[string]string) { m["periodType"] = p } }
-func WithChannel(c string) Option     { return func(m map[string]string) { m["channel"] = c } }
-func WithVersion(v string) Option     { return func(m map[string]string) { m["version"] = v } }
-func WithStatType(s string) Option    { return func(m map[string]string) { m["statType"] = s } }
+func WithPeriodType(p string) Option    { return func(m map[string]string) { m["periodType"] = p } }
+func WithChannel(c string) Option       { return func(m map[string]string) { m["channel"] = c } }
+func WithVersion(v string) Option       { return func(m map[string]string) { m["version"] = v } }
+func WithStatType(s string) Option      { return func(m map[string]string) { m["statType"] = s } }
 func WithRetentionType(t string) Option { return func(m map[string]string) { m["type"] = t } }
 
 func applyOptions(params map[string]string, opts []Option) {

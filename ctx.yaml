@@ -1,13 +1,20 @@
 name: '@biao29/umeng'
 version: 0.1.1
 type: cli
-description: umeng stats api
+description: |
+    友盟 (Umeng) 移动分析 Open API CLI 工具。查看应用列表、留存率、活跃用户、
+    新增用户、启动次数、时长统计、渠道数据等核心指标。
 author: biao29
 license: MIT
 repository: https://github.com/biao29/umeng-cli
+keywords:
+    - umeng
+    - /umeng
+    - 友盟
+    - mobile analytics
+    - app stats
 skill:
     entry: skills/umeng/SKILL.md
-    origin: native
 cli:
     binary: umeng
     verify: umeng --version

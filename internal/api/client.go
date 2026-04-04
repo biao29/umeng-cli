@@ -77,9 +77,9 @@ func (c *Client) Call(method string, params map[string]string) (json.RawMessage,
 		}
 
 		body, err := func() ([]byte, error) {
-				defer resp.Body.Close()
-				return io.ReadAll(resp.Body)
-			}()
+			defer resp.Body.Close()
+			return io.ReadAll(resp.Body)
+		}()
 		if err != nil {
 			lastErr = fmt.Errorf("读取响应失败: %w", err)
 			continue
